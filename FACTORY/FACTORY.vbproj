@@ -1,0 +1,588 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0866314B-00BC-4EA1-8B36-8E083E4E5B93}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>FACTORY.My.MyApplication</StartupObject>
+    <RootNamespace>FACTORY</RootNamespace>
+    <AssemblyName>FACTORY</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\ASUS\Desktop\NewProgram\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>2</ApplicationRevision>
+    <ApplicationVersion>1.0.0.2</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>FACTORY.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>FACTORY.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>D59615D6A73B69BFACFFE2E00D270CF251514618</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>FACTORY_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data, Version=8.0.12.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="MySql.Data.EntityFramework, Version=8.0.12.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="MySQL.Data.EntityFrameworkCore, Version=8.0.12.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="MySQL.Data.EntityFrameworkCore.Design, Version=8.0.12.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="MySql.Web, Version=8.0.12.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AllCosts.Designer.vb">
+      <DependentUpon>AllCosts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AllCosts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BillsForm.Designer.vb">
+      <DependentUpon>BillsForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BillsForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CompanyMachines.Designer.vb">
+      <DependentUpon>CompanyMachines.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CompanyMachines.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ElectricStore.Designer.vb">
+      <DependentUpon>ElectricStore.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ElectricStore.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ElectricStoreOut.Designer.vb">
+      <DependentUpon>ElectricStoreOut.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ElectricStoreOut.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HRFrom.Designer.vb">
+      <DependentUpon>HRFrom.vb</DependentUpon>
+    </Compile>
+    <Compile Include="HRFrom.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.vb">
+      <DependentUpon>MainForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManufacturingCosts.Designer.vb">
+      <DependentUpon>ManufacturingCosts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ManufacturingCosts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MoneyIncome.Designer.vb">
+      <DependentUpon>MoneyIncome.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MoneyIncome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="ProjectCostForm.Designer.vb">
+      <DependentUpon>ProjectCostForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ProjectCostForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegularExpenses.Designer.vb">
+      <DependentUpon>RegularExpenses.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RegularExpenses.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SalariesForm.Designer.vb">
+      <DependentUpon>SalariesForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SalariesForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StoreInForm.Designer.vb">
+      <DependentUpon>StoreInForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StoreInForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StoreOut.Designer.vb">
+      <DependentUpon>StoreOut.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StoreOut.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SupplierForm.Designer.vb">
+      <DependentUpon>SupplierForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Taxes.Designer.vb">
+      <DependentUpon>Taxes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Taxes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ToolsForm.Designer.vb">
+      <DependentUpon>ToolsForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ToolsForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WorkOrderFormvb.Designer.vb">
+      <DependentUpon>WorkOrderFormvb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="WorkOrderFormvb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AllCosts.resx">
+      <DependentUpon>AllCosts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillsForm.resx">
+      <DependentUpon>BillsForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CompanyMachines.resx">
+      <DependentUpon>CompanyMachines.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ElectricStore.resx">
+      <DependentUpon>ElectricStore.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ElectricStoreOut.resx">
+      <DependentUpon>ElectricStoreOut.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HRFrom.resx">
+      <DependentUpon>HRFrom.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManufacturingCosts.resx">
+      <DependentUpon>ManufacturingCosts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MoneyIncome.resx">
+      <DependentUpon>MoneyIncome.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProjectCostForm.resx">
+      <DependentUpon>ProjectCostForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegularExpenses.resx">
+      <DependentUpon>RegularExpenses.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SalariesForm.resx">
+      <DependentUpon>SalariesForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StoreInForm.resx">
+      <DependentUpon>StoreInForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StoreOut.resx">
+      <DependentUpon>StoreOut.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SupplierForm.resx">
+      <DependentUpon>SupplierForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Taxes.resx">
+      <DependentUpon>Taxes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ToolsForm.resx">
+      <DependentUpon>ToolsForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WorkOrderFormvb.resx">
+      <DependentUpon>WorkOrderFormvb.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="FACTORY_TemporaryKey.pfx" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home-blue-flash.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blank-light-blue-button-hi.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\App-ark-2-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Look-disabled-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Button-Download-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Shopping-cart-insert-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Actions-list-add-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Shopping-cart-insert-icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bookmark-add-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circle-apply-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Actions-dialog-close-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\profikle.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Actions-list-add-icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Comment-edit-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trash-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lathe-machine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bending.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tools.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\store2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping-basket.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping-cart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delivery.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\economy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\robotic-arm.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mony.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping-store.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\salary.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tax.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bill.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cash-register-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Money-Graph-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\webdev-money-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\coin-us-dollar-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gear-animation-orange.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\light-texture-duplicate-backgrounds-wallpapers.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\box-out-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Box-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Users-Workers-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cash-register-icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\5BiM.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Medical-invoice-information-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\untitled-1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save-money.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\contract_payment_methods-512.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\seo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\markoom logo.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\electricity.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\elect.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vfd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-electrical.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-electrical1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ElectricalEng.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chr.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\credit-card.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Money-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Button-Refresh-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TeknoSort.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\markoom logo1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6.1 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SqlServer.Express.10.5">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2008 R2 Express</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SqlServer.Express.11.0">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2012 Express</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SqlServer.SqlLocalDB.11.1">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2012 Express LocalDB</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SqlServer.SQLSysClrTypes.12.0.x64">
+      <Visible>False</Visible>
+      <ProductName>Microsoft® System CLR Types for SQL Server® 2014 %28x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SqlServer.SQLSysClrTypes.12.0.x86">
+      <Visible>False</Visible>
+      <ProductName>Microsoft® System CLR Types for SQL Server® 2014 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Visual.C++.14.0.arm">
+      <Visible>False</Visible>
+      <ProductName>Visual C++ "14" Runtime Libraries %28ARM%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Visual.C++.14.0.x64">
+      <Visible>False</Visible>
+      <ProductName>Visual C++ "14" Runtime Libraries %28x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Visual.C++.14.0.x86">
+      <Visible>False</Visible>
+      <ProductName>Visual C++ "14" Runtime Libraries %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

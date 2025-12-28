@@ -1,0 +1,716 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="MenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="MenuStrip1.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="MenuStrip1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 11pt</value>
+  </data>
+  <data name="FileToolStripMenuItem.AutoSize" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="FileToolStripMenuItem.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="FileToolStripMenuItem.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="FileToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="FileToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>122, 46</value>
+  </data>
+  <data name="FileToolStripMenuItem.Text" xml:space="preserve">
+    <value>        File        </value>
+  </data>
+  <data name="FileToolStripMenuItem.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="FileToolStripMenuItem.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>Overlay</value>
+  </data>
+  <data name="ToolStripMenuItem1.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+</value>
+  </data>
+  <data name="ToolStripMenuItem1.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="ToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>137, 43</value>
+  </data>
+  <data name="ToolStripMenuItem1.Text" xml:space="preserve">
+    <value>       Cari Hesap    </value>
+  </data>
+  <data name="PropertyOfCompanyToolStripMenuItem.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11pt</value>
+  </data>
+  <data name="PropertyOfCompanyToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="PropertyOfCompanyToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>204, 43</value>
+  </data>
+  <data name="PropertyOfCompanyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Property Of Company  </value>
+  </data>
+  <data name="STOREToolStripMenuItem.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="STOREToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="STOREToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 43</value>
+  </data>
+  <data name="STOREToolStripMenuItem.Text" xml:space="preserve">
+    <value>     STORE           </value>
+  </data>
+  <data name="CostsToolStripMenuItem.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="CostsToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="CostsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>199, 43</value>
+  </data>
+  <data name="CostsToolStripMenuItem.Text" xml:space="preserve">
+    <value>    Costs _ Expense   </value>
+  </data>
+  <data name="PaymentsToolStripMenuItem.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="PaymentsToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="PaymentsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>145, 43</value>
+  </data>
+  <data name="PaymentsToolStripMenuItem.Text" xml:space="preserve">
+    <value>    Payments  </value>
+  </data>
+  <data name="CalculationOfCostsToolStripMenuItem.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Arial, 12pt</value>
+  </data>
+  <data name="CalculationOfCostsToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="CalculationOfCostsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>187, 43</value>
+  </data>
+  <data name="CalculationOfCostsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Calculation of costs</value>
+  </data>
+  <data name="MenuStrip1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="MenuStrip1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1310, 47</value>
+  </data>
+  <data name="MenuStrip1.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;MenuStrip1.Name" xml:space="preserve">
+    <value>MenuStrip1</value>
+  </data>
+  <data name="&gt;&gt;MenuStrip1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.MenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;MenuStrip1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;MenuStrip1.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="ExitToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>183, 22</value>
+  </data>
+  <data name="ExitToolStripMenuItem.Text" xml:space="preserve">
+    <value>Project ID</value>
+  </data>
+  <data name="ExitToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>183, 22</value>
+  </data>
+  <data name="ExitToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Company INFO</value>
+  </data>
+  <data name="ExitToolStripMenuItem2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>183, 22</value>
+  </data>
+  <data name="ExitToolStripMenuItem2.Text" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="MACHToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="MACHToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>184, 54</value>
+  </data>
+  <data name="MACHToolStripMenuItem.Text" xml:space="preserve">
+    <value>MACHINES</value>
+  </data>
+  <data name="TOOLSToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="TOOLSToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>184, 54</value>
+  </data>
+  <data name="TOOLSToolStripMenuItem.Text" xml:space="preserve">
+    <value>TOOLS</value>
+  </data>
+  <data name="STOKEINToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="STOKEINToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>234, 38</value>
+  </data>
+  <data name="STOKEINToolStripMenuItem.Text" xml:space="preserve">
+    <value>STORE IN</value>
+  </data>
+  <data name="STOKEOUTToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="STOKEOUTToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>234, 38</value>
+  </data>
+  <data name="STOKEOUTToolStripMenuItem.Text" xml:space="preserve">
+    <value>STORE OUT</value>
+  </data>
+  <data name="ElectricalStoreINToolStripMenuItem.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="ElectricalStoreINToolStripMenuItem.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="ElectricalStoreINToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>234, 38</value>
+  </data>
+  <data name="ElectricalStoreINToolStripMenuItem.Text" xml:space="preserve">
+    <value>Electrical Store IN</value>
+  </data>
+  <data name="ElectricalStoreINToolStripMenuItem.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>Overlay</value>
+  </data>
+  <data name="ElectricalStoreOUTToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>234, 38</value>
+  </data>
+  <data name="ElectricalStoreOUTToolStripMenuItem.Text" xml:space="preserve">
+    <value>Electrical Store OUT</value>
+  </data>
+  <data name="SUPPLERSToolStripMenuItem1.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="SUPPLERSToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>234, 38</value>
+  </data>
+  <data name="SUPPLERSToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Supplers ID</value>
+  </data>
+  <data name="ManufacturingExpensesToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="ManufacturingExpensesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>260, 38</value>
+  </data>
+  <data name="ManufacturingExpensesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Manufacturing expenses</value>
+  </data>
+  <data name="RegularExpensesToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="RegularExpensesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>260, 38</value>
+  </data>
+  <data name="RegularExpensesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Regular expenses-Daily</value>
+  </data>
+  <data name="SalariesAndChargesToolStripMenuItem.ImageAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="SalariesAndChargesToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="SalariesAndChargesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>244, 38</value>
+  </data>
+  <data name="SalariesAndChargesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Salaries and Charges</value>
+  </data>
+  <data name="TaxesToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="TaxesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>244, 38</value>
+  </data>
+  <data name="TaxesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Taxes</value>
+  </data>
+  <data name="BillesToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="BillesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>244, 38</value>
+  </data>
+  <data name="BillesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Bills</value>
+  </data>
+  <data name="ProjectCostsToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="ProjectCostsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>265, 38</value>
+  </data>
+  <data name="ProjectCostsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Project Costs</value>
+  </data>
+  <data name="ALLCostsInTimeToolStripMenuItem.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="ALLCostsInTimeToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>265, 38</value>
+  </data>
+  <data name="ALLCostsInTimeToolStripMenuItem.Text" xml:space="preserve">
+    <value>ALL Costs byTime</value>
+  </data>
+  <data name="ExcToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>265, 38</value>
+  </data>
+  <data name="ExcToolStripMenuItem.Text" xml:space="preserve">
+    <value>Exchange Income Money</value>
+  </data>
+  <data name="PictureBox1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="PictureBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1162, 0</value>
+  </data>
+  <data name="PictureBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 42</value>
+  </data>
+  <data name="PictureBox1.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="PictureBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;PictureBox1.Name" xml:space="preserve">
+    <value>PictureBox1</value>
+  </data>
+  <data name="&gt;&gt;PictureBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PictureBox1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;PictureBox1.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="Button1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>463, 113</value>
+  </data>
+  <data name="Button1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>210, 112</value>
+  </data>
+  <data name="Button1.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="Button1.Text" xml:space="preserve">
+    <value>Button1</value>
+  </data>
+  <data name="&gt;&gt;Button1.Name" xml:space="preserve">
+    <value>Button1</value>
+  </data>
+  <data name="&gt;&gt;Button1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Button1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Button1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="DataGridView1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>371, 254</value>
+  </data>
+  <data name="DataGridView1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>397, 204</value>
+  </data>
+  <data name="DataGridView1.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;DataGridView1.Name" xml:space="preserve">
+    <value>DataGridView1</value>
+  </data>
+  <data name="&gt;&gt;DataGridView1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;DataGridView1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;DataGridView1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>25</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1310, 716</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="&gt;&gt;FileToolStripMenuItem.Name" xml:space="preserve">
+    <value>FileToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;FileToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ExitToolStripMenuItem.Name" xml:space="preserve">
+    <value>ExitToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ExitToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ExitToolStripMenuItem1.Name" xml:space="preserve">
+    <value>ExitToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;ExitToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ExitToolStripMenuItem2.Name" xml:space="preserve">
+    <value>ExitToolStripMenuItem2</value>
+  </data>
+  <data name="&gt;&gt;ExitToolStripMenuItem2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItem1.Name" xml:space="preserve">
+    <value>ToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PropertyOfCompanyToolStripMenuItem.Name" xml:space="preserve">
+    <value>PropertyOfCompanyToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;PropertyOfCompanyToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;MACHToolStripMenuItem.Name" xml:space="preserve">
+    <value>MACHToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;MACHToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TOOLSToolStripMenuItem.Name" xml:space="preserve">
+    <value>TOOLSToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;TOOLSToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;STOREToolStripMenuItem.Name" xml:space="preserve">
+    <value>STOREToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;STOREToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;STOKEINToolStripMenuItem.Name" xml:space="preserve">
+    <value>STOKEINToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;STOKEINToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;STOKEOUTToolStripMenuItem.Name" xml:space="preserve">
+    <value>STOKEOUTToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;STOKEOUTToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ElectricalStoreINToolStripMenuItem.Name" xml:space="preserve">
+    <value>ElectricalStoreINToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ElectricalStoreINToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ElectricalStoreOUTToolStripMenuItem.Name" xml:space="preserve">
+    <value>ElectricalStoreOUTToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ElectricalStoreOUTToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SUPPLERSToolStripMenuItem1.Name" xml:space="preserve">
+    <value>SUPPLERSToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;SUPPLERSToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;CostsToolStripMenuItem.Name" xml:space="preserve">
+    <value>CostsToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;CostsToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ManufacturingExpensesToolStripMenuItem.Name" xml:space="preserve">
+    <value>ManufacturingExpensesToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ManufacturingExpensesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;RegularExpensesToolStripMenuItem.Name" xml:space="preserve">
+    <value>RegularExpensesToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;RegularExpensesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PaymentsToolStripMenuItem.Name" xml:space="preserve">
+    <value>PaymentsToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;PaymentsToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SalariesAndChargesToolStripMenuItem.Name" xml:space="preserve">
+    <value>SalariesAndChargesToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;SalariesAndChargesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TaxesToolStripMenuItem.Name" xml:space="preserve">
+    <value>TaxesToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;TaxesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;BillesToolStripMenuItem.Name" xml:space="preserve">
+    <value>BillesToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;BillesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;CalculationOfCostsToolStripMenuItem.Name" xml:space="preserve">
+    <value>CalculationOfCostsToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;CalculationOfCostsToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ProjectCostsToolStripMenuItem.Name" xml:space="preserve">
+    <value>ProjectCostsToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ProjectCostsToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ALLCostsInTimeToolStripMenuItem.Name" xml:space="preserve">
+    <value>ALLCostsInTimeToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ALLCostsInTimeToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ExcToolStripMenuItem.Name" xml:space="preserve">
+    <value>ExcToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ExcToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>Form1</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>
